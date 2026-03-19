@@ -1,2 +1,3 @@
-# hyper-recipe-manager-hb5c
-Automated issue comment bot repository
+# Hyper Recipe Manager Hb5C
+
+Automated issue comment bot repository.
